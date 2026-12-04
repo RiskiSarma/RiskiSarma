@@ -68,8 +68,6 @@ A web-based application designed to help business owners manage sales transactio
 
 **Tech Stack:** Laravel, PHP, MySQL, JavaScript, Tailwind CSS
 
-[View Repository](https://github.com/RiskiSarma/KasirHub)
-
 **2. Presensi Cafe — Employee Attendance Management System**
 
 A web-based attendance management application designed for cafe and restaurant operations.
@@ -82,8 +80,6 @@ A web-based attendance management application designed for cafe and restaurant o
 - Attendance reports and monthly recaps.
 
 **Tech Stack:** Laravel, PHP, Next.js, React.js, TypeScript, MySQL, Python
-
-[View Repository](https://github.com/RiskiSarma/Presensi-cafe)
 
 **3. BPVP Training Information System**
 

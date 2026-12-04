@@ -2,9 +2,9 @@
 
 ### Full Stack Developer | Software Developer | Data Analyst | IT Support
 
-I'm an Informatics Engineering graduate with experience in developing web-based applications, backend development, and IT support. I have worked on application development for business and operational needs, including an internal cooperative management system and a training information system.
+I'm an Informatics Engineering graduate with experience in web application development, backend development, and IT support. I have experience building web-based applications for business and operational needs, including training management systems, point-of-sale applications, and employee attendance management systems.
 
-I'm interested in building functional, reliable, and user-friendly applications. I enjoy learning new technologies, solving problems, and continuously improving my software development skills.
+I'm passionate about developing practical digital solutions, exploring new technologies, and continuously improving my skills in software development.
 
 ---
 
@@ -26,18 +26,20 @@ I'm interested in building functional, reliable, and user-friendly applications.
 - Tailwind CSS
 - Bootstrap
 
-**Database & Tools**
+**Database**
 - MySQL
+
+**Tools & Technologies**
 - Git & GitHub
 - Postman
 - Docker
 
 ---
 
-### 💼 Experience
+### 💼 Professional Experience
 
 **Website Developer & IT Support**  
-PT BPR Syariah Hikmah Wakilah, Banda Aceh  
+PT BPR Syariah Hikmah Wakilah — Banda Aceh  
 *5 Months 2 Weeks*
 
 - Developed an internal web-based cooperative management application to support employee operations.
@@ -56,21 +58,27 @@ BPVP Banda Aceh — MagangHub Kemnaker
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Projects & Products
 
-**1. KasirHub — Point of Sale & Business Management System**
+**1. Karyalokal — Digital Solutions Brand**
 
-A web-based application designed to help business owners manage sales transactions and business operations.
+Karyalokal is a technology brand focused on developing digital solutions and software applications to support business operations.
+
+Products developed under Karyalokal:
+
+**KasirHub — Point of Sale & Business Management System**
+
+A subscription-based business management application designed to help business owners manage their daily operations.
 
 - Sales transaction management.
-- Product and stock management.
-- Business management features.
+- Product and inventory management.
+- Employee and staff management.
+- Cashier shift management.
+- Sales reporting.
 
-**Tech Stack:** Laravel, PHP, MySQL, JavaScript, Tailwind CSS
+**Presensi Cafe — Employee Attendance Management System**
 
-**2. Presensi Cafe — Employee Attendance Management System**
-
-A web-based attendance management application designed for cafe and restaurant operations.
+A subscription-based attendance management application designed for cafe and restaurant operations.
 
 - Face recognition-based attendance verification.
 - GPS-based location validation.
@@ -79,9 +87,9 @@ A web-based attendance management application designed for cafe and restaurant o
 - Leave requests and shift exchange.
 - Attendance reports and monthly recaps.
 
-**Tech Stack:** Laravel, PHP, Next.js, React.js, TypeScript, MySQL, Python
+**Repository:** [Karyalokal](https://github.com/RiskiSarma/Karya-Lokal)
 
-**3. BPVP Training Information System**
+**2. BPVP Training Information System**
 
 A web-based application developed during my internship at BPVP Banda Aceh to support training administration and operational activities.
 
@@ -126,7 +134,8 @@ BPVP Banda Aceh
 
 ### 🎓 Education
 
-**Politeknik Negeri Lhokseumawe**  
+**Politeknik Negeri Lhokseumawe**
+
 Applied Bachelor's Degree (D-IV) in Informatics Engineering
 
 GPA: **3.48 / 4.00**
@@ -138,7 +147,10 @@ GPA: **3.48 / 4.00**
 - Portofolio: [My Portfolio](https://riskisarma.github.io/Portofolio-Profesional---Sarma/)
 - LinkedIn: [My LinkedIn](https://www.linkedin.com/in/riski-sarma-670746221/)
 - GitHub: [RiskiSarma](https://github.com/RiskiSarma)
+- Karyalokal: [GitHub Repository](https://github.com/RiskiSarma/Karya-Lokal)
 
-I'm always open to learning, collaborating, and exploring opportunities in software development.
+---
+
+I'm always open to learning, collaborating, and exploring new opportunities in software development.
 
 Thanks for visiting my profile! 🚀

@@ -135,7 +135,7 @@ GPA: **3.48 / 4.00**
 
 ### 📫 Connect with Me
 
-- Portfolio: [My Portfolio](https://riskisarma.github.io/Portofolio-Profesional---Sarma/)
+- Portofolio: [My Portfolio](https://riskisarma.github.io/Portofolio-Profesional---Sarma/)
 - LinkedIn: [My LinkedIn](https://www.linkedin.com/in/riski-sarma-670746221/)
 - GitHub: [RiskiSarma](https://github.com/RiskiSarma)
 

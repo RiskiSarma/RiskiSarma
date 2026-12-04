@@ -1,17 +1,21 @@
 # Hi, I'm Rizki Saputra Sarma 👋
 
-### Junior Software Developer | Full Stack Developer
+### Full Stack Developer | Software Developer | Data Analyst | IT Support
 
-I'm an Information Technology graduate with a strong interest in web application development. I enjoy building web applications, developing REST APIs, working with databases, and learning new technologies.
+I'm an Informatics Engineering graduate with experience in developing web-based applications, backend development, and IT support. I have worked on application development for business and operational needs, including an internal cooperative management system and a training information system.
 
-I have experience developing internal business applications and information systems through professional experience, internships, and independent projects.
+I'm interested in building functional, reliable, and user-friendly applications. I enjoy learning new technologies, solving problems, and continuously improving my software development skills.
 
-### 🚀 Technical Skills
+---
+
+### 🛠️ Tech Stack
 
 **Programming Languages**
 - PHP
 - JavaScript
-- HTML5 & CSS3
+- TypeScript
+- HTML5
+- CSS3
 
 **Frameworks & Libraries**
 - Laravel
@@ -28,38 +32,115 @@ I have experience developing internal business applications and information syst
 - Postman
 - Docker
 
-### 💻 Featured Projects
+---
 
-**1. Presensi Cafe**
-- Web-based employee attendance management application.
-- Developed with Laravel and Next.js.
-- Includes attendance-related functionality and backend/frontend integration.
+### 💼 Experience
 
-**2. Training Information System – BPVP Banda Aceh**
-- Developed during my Full Stack Developer internship.
-- Supports training program management and administrative processes.
-- Built using Laravel, PHP, JavaScript, and MySQL.
+**Website Developer & IT Support**  
+PT BPR Syariah Hikmah Wakilah, Banda Aceh  
+*5 Months 2 Weeks*
 
-**3. Helpdesk Ticketing System**
-- Web-based ticket management application.
-- Built with React.js, Node.js, Express.js, and MySQL.
-- Implements REST API integration between frontend and backend.
+- Developed an internal web-based cooperative management application to support employee operations.
+- Performed hardware and software troubleshooting.
+- Assisted with Windows installation and general IT support activities.
 
-### 🎓 Education & Experience
+**Full Stack Developer Intern**  
+BPVP Banda Aceh — MagangHub Kemnaker  
+*6 Months*
 
-- **Bachelor of Applied Informatics (D-IV)** – Politeknik Negeri Lhokseumawe.
-- **Website Developer & IT Support** – PT BPR Syariah Hikmah Wakilah.
-- **Full Stack Developer Intern** – BPVP Banda Aceh.
-- **Web Development Training** – Node.js and React.js, BPVP Banda Aceh.
-- Competency Assessment: **Competent**.
+- Developed a web-based Training Information System to support administrative and operational activities.
+- Implemented features for managing training programs and instructor data.
+- Automated the generation of participant certificates (SK Peserta) and instructor assignment letters (SP Instruktur).
+- Integrated the Proglat/SKKNI API to synchronize training program data with the application database.
+- Collaborated with fellow interns and BPVP staff throughout the development process.
 
-### 🌱 Currently Learning
+---
 
-- Building scalable web applications.
-- Improving backend development and REST API design.
-- Exploring modern JavaScript technologies.
+### 🚀 Featured Projects
 
-### 📫 Connect With Me
+**1. KasirHub — Point of Sale & Business Management System**
 
-- GitHub: https://github.com/RiskiSarma
-- LinkedIn: https://www.linkedin.com/in/riski-sarma-670746221/
+A web-based application designed to help business owners manage sales transactions and business operations.
+
+- Sales transaction management.
+- Product and stock management.
+- Business management features.
+
+**Tech Stack:** Laravel, PHP, MySQL, JavaScript, Tailwind CSS
+
+[View Repository](https://github.com/RiskiSarma/KasirHub)
+
+**2. Presensi Cafe — Employee Attendance Management System**
+
+A web-based attendance management application designed for cafe and restaurant operations.
+
+- Face recognition-based attendance verification.
+- GPS-based location validation.
+- Employee and branch management.
+- Shift and work schedule management.
+- Leave requests and shift exchange.
+- Attendance reports and monthly recaps.
+
+**Tech Stack:** Laravel, PHP, Next.js, React.js, TypeScript, MySQL, Python
+
+[View Repository](https://github.com/RiskiSarma/Presensi-cafe)
+
+**3. BPVP Training Information System**
+
+A web-based application developed during my internship at BPVP Banda Aceh to support training administration and operational activities.
+
+- Training program management.
+- Instructor data management.
+- Automated document generation for participants and instructors.
+- Proglat/SKKNI API integration.
+
+**Tech Stack:** PHP, Laravel, JavaScript, MySQL, HTML, CSS, Bootstrap
+
+---
+
+### 🏅 Certifications
+
+- **Data Analyst** — Badan Nasional Sertifikasi Profesi (BNSP)  
+  July 2026 – July 2029
+
+- **Data Analyst** — RevoU  
+  May 2026
+
+- **Software Engineering: Backend Development** — MySkil  
+  March 2026
+
+- **AI and Automation with n8n** — MySkil  
+  March 2026
+
+- **Web Developer** — Badan Nasional Sertifikasi Profesi (BNSP)  
+  October 2025 – October 2028
+
+---
+
+### 📚 Training & Competency Assessment
+
+**Web Development with Node.js and React.js**  
+BPVP Banda Aceh
+
+- Completed a 20-day web development training program.
+- Participated in a competency assessment after completing the training.
+- Competency assessment result: **Competent**.
+
+---
+
+### 🎓 Education
+
+**Politeknik Negeri Lhokseumawe**  
+Applied Bachelor's Degree (D-IV) in Informatics Engineering
+
+GPA: **3.48 / 4.00**
+
+---
+
+### 📫 Connect with Me
+
+- GitHub: [RiskiSarma](https://github.com/RiskiSarma)
+
+I'm always open to learning, collaborating, and exploring opportunities in software development.
+
+Thanks for visiting my profile! 🚀

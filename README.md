@@ -139,7 +139,8 @@ GPA: **3.48 / 4.00**
 
 ### 📫 Connect with Me
 
-- GitHub: [RiskiSarma](https://github.com/RiskiSarma)
+- GitHub: https://github.com/RiskiSarma
+- LinkedIn : https://www.linkedin.com/in/riski-sarma-670746221/
 
 I'm always open to learning, collaborating, and exploring opportunities in software development.
 

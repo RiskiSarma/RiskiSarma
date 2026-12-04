@@ -61,5 +61,5 @@ I have experience developing internal business applications and information syst
 
 ### 📫 Connect With Me
 
-- GitHub: [RiskiSarma](https://github.com/RiskiSarma)
-- LinkedIn: [Add your LinkedIn profile URL](#)
+- GitHub: https://github.com/RiskiSarma
+- LinkedIn: https://www.linkedin.com/in/riski-sarma-670746221/
